@@ -12,7 +12,7 @@ lang: en
 
 # Ken Morotomi
 
-Incoming Ph.D. Student in Economics  
+Ph.D. Student in Economics  
 George Washington University
 
 <div class="social-links">
@@ -41,9 +41,9 @@ George Washington University
 
 ## About
 
-I am an incoming Ph.D. student in Economics at George Washington University. My research interests are in applied microeconomics, with a focus on development economics and labor economics.
+I am a first year Ph.D. student in Economics at George Washington University. My research interests are in applied microeconomics, with a focus on development economics and labor economics.
 
-Before beginning my PhD, I worked at Charles River Associates in Boston. I received my B.A. in Economics and German from Williams College.
+Before beginning my Ph.D., I worked at Charles River Associates in Boston. I received my B.A. in Economics and German from Williams College.
 
 ## Research Interests
 
@@ -51,7 +51,7 @@ Applied microeconomics · Development economics · Labor economics
 
 ## Contact
 
-ken.morotomi [at] gwu [dot] edu
+ken.morotomi@gwu.edu
 
 :::
 
